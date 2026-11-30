@@ -55,6 +55,7 @@ A small always-on-top Windows window that lists the live Claude Code sessions in
 
 - Commit on your own in small, topical steps: `feat:`, `fix:`, `docs:`, `refactor:`, `chore:`, English subject and body, the body says why.
 - `git commit -m "subject" -m "body"`; no heredocs.
+- A pre-commit hook runs `npm test` (`scripts/git-hooks/`, enabled per clone with `git config core.hooksPath scripts/git-hooks`). `tests/standards.test.mjs` holds the project rules a machine can decide (no dependencies, no HTML strings in the page, who may start other programs); a new mechanical rule goes there, not into `CODING_STANDARDS.md`.
 - The repo is public: `origin` is `https://github.com/aploe/agent-tower`, licence PolyForm Internal Use 1.0.0 (`LICENSE`). Push only when André says so.
 - Because it is public, fixtures, tests, code comments and commit messages carry no real session titles, session ids, project folder names, user paths or other private data; sample data is made up.
 - The history before the first public commit is kept locally under the tag `pre-public`. Never push that tag or anything based on it.

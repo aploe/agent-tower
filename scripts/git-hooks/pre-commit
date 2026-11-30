@@ -1,0 +1,4 @@
+#!/bin/sh
+# The test suite before every commit (tests.sh).
+# Enabled with: git config core.hooksPath scripts/git-hooks
+exec sh "$(dirname "$0")/tests.sh"
