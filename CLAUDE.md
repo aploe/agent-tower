@@ -6,6 +6,7 @@ A small always-on-top Windows window that lists the live Claude Code sessions in
 - Plan: `docs/superpowers/plans/2026-11-16-agent-tower-stage-1.md`. Tasks are worked off in order; tick the checkboxes as you go.
 - Answering from the widget (stage 2): design `docs/superpowers/specs/2026-11-17-agent-tower-stage-2-design.md`, plan `docs/superpowers/plans/2026-11-17-agent-tower-stage-2.md`. Read the design before touching `src/requests.mjs`, the hook or answer routes in `src/app.mjs`, the request blocks of the page, or `scripts/answer-hook.mjs`; its facts table (F35 and up) says what was measured about Claude Code's hook and what was not.
 - `docs/superpowers/` (specs and plans) is local only: gitignored and not in the public repo since 2026-11-17. Read, write and tick there as before, but never commit it.
+- Words: `GLOSSARY.md` fixes the project's terms (state names, hidden rows, requests and "no decision"). Use them in specs, comments and new names; where an identifier in the code still differs (`waiting` for Done, `prompt` for Asking, `dismissed` for Hidden), the glossary names the meaning and the identifier stays until it is renamed on purpose.
 - Visual reference: `scratchpad/reel/` (stills of the reel "Agent Huddle"). The look is the target, the mascot is not copied.
 - The parent folder's `~/personal-projects/CLAUDE.md` applies too: answer André in German, prefer simple solutions.
 
